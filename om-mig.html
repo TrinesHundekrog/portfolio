@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trine Færk Marcussen | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+    <!-- Menu til computer -->
+    <nav class="desktop-menu">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/logo.png"
+                 alt="Forside">
+        </a>
+
+        <a href="index.html">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Menu til mobil -->
+    <div class="mobil-header">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/logo.png"
+                 alt="Forside">
+        </a>
+
+        <button class="menu-knap"
+                aria-label="Menu"
+                aria-expanded="false"
+                aria-controls="mobil-navigation"
+                onclick="skiftMenu()">
+
+            <img src="images/kodben.png" alt="">
+
+        </button>
+
+        <nav class="mobil-links"
+             id="mobil-navigation" hidden>
+
+            <a href="index.html">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-mig.html">Om mig</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </div>
+
+    <script>
+        function skiftMenu() {
+            const menu = document.getElementById("mobil-navigation");
+            const knap = document.querySelector(".menu-knap");
+
+            menu.hidden = !menu.hidden;
+            knap.setAttribute("aria-expanded", String(!menu.hidden));
+        }
+    </script>
+
+</header>
+
+
+    <!-- Forside -->
+    <main class="om-mig">
+
+    <img class="om-mig-billede"
+         src="images/om-mig.jpg"
+         alt="Trine sammen med Molly i skoven">
+
+    <!-- De tre bokse -->
+    <section class="om-mig-bokse">
+
+        <details class="om-boks lilla">
+            <summary>Lidt om mig</summary>
+
+            <div class="om-indhold">
+
+                <img class="hund-illustration"
+                     src="images/hund.png" alt="">
+
+                <p>Mit navn er Trine Færk Marcussen, og jeg studerer multimediedesign.</p>
+
+                <p>Jeg er en kreativ person med en stor passion for hunde, dyr og natur. Jeg holder af at arbejde med visuel kommunikation og kombinere billeder, farver og tekst til et sammenhængende visuelt udtryk.</p>
+
+                <p>Jeg er nysgerrig på nye kreative muligheder og elsker at se mine idéer udvikle sig fra koncept til færdigt produkt.</p>
+
+            </div>
+        </details>
+
+        <details class="om-boks blaa">
+            <summary>Når passion møder kreativitet</summary>
+
+            <div class="om-indhold">
+
+                <img class="hund-illustration"
+                     src="images/hund.png" alt="">
+
+                <p>Hunde har en stor betydning i mit liv, både personligt og fagligt. Jeg er uddannet hundetræner og har min egen virksomhed, Trines Hundekrog.</p>
+
+                <p>Min hundefaglige baggrund har givet mig en forståelse for hundeejernes behov og interesser.</p>
+
+                <p>Jeg drømmer om at kombinere denne viden med multimediedesign og skabe autentisk og målrettet visuel kommunikation for virksomheder inden for hunde, dyr og natur.</p>
+
+            </div>
+        </details>
+
+        <details class="om-boks groen">
+            <summary>Min vej til multimediedesign</summary>
+
+            <div class="om-indhold">
+
+                <img class="hund-illustration"
+                     src="images/hund.png" alt="">
+
+                <ul class="tidslinje">
+
+                    <li>
+                        <strong>2025 · Færdig med 3-årig HF</strong>
+                        <p>Jeg afsluttede min 3-årige HF på VUC.</p>
+                    </li>
+
+                    <li>
+                        <strong>August 2025 · Mine første hundehold</strong>
+                        <p>Jeg begyndte at holde egne hold sideløbende med mit forløb som føl hos Øreholmgaard.</p>
+                    </li>
+
+                    <li>
+                        <strong>Oktober 2025 · DKK-opdrætter</strong>
+                        <p>Jeg blev opdrætter i Dansk Kennel Klub.</p>
+                    </li>
+
+                    <li>
+                        <strong>Februar 2026 · Færdig som grundinstruktør</strong>
+                        <p>Jeg afsluttede Dansk Kennel Klubs grundinstruktøruddannelse.</p>
+                    </li>
+
+                    <li>
+                        <strong>Trines Hundekrog</strong>
+                        <p>Jeg har min egen virksomhed, Trines Hundekrog.</p>
+                    </li>
+
+                    <li>
+                        <strong>Multimediedesign</strong>
+                        <p>I dag studerer jeg multimediedesign og arbejder med visuel kommunikation.</p>
+                    </li>
+
+                    <li>
+                        <strong>Mit næste mål</strong>
+                        <p>Jeg vil kombinere de to fagligheder og skabe visuel kommunikation for virksomheder inden for hunde, dyr og natur.</p>
+                    </li>
+
+                </ul>
+
+            </div>
+        </details>
+
+    </section>
+
+    <!-- Min værktøjskasse -->
+    <section class="vaerktoejskasse">
+
+        <h2>Min værktøjskasse</h2>
+
+        <img src="images/vaerktoejskasse.png"
+             alt="Word, Edits, VN, VS Code, Simply, Meta Business, Figma, GitHub og ChatGPT">
+
+    </section>
+
+</main>
+
+    <!-- Footer -->
+<footer>
+
+    <img class="underskrift"
+         src="images/underskrift.png"
+         alt="Trine Færk Marcussen">
+
+    <img class="footer-ikoner"
+         src="images/footer-ikoner.png"
+         alt="Mine kreative kompetencer">
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på sociale medier">
+
+    </a>
+
+</footer>
+
+</body>
+</html>

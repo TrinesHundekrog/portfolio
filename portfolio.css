@@ -1,0 +1,1015 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Emilys+Candy&family=Open+Sans:wght@400;600;700&display=swap');
+
+/* Mine farver fra Figma */
+:root {
+    --creme: #FFF7EF;
+    --lyseroed: #E2D6D9;
+    --blaa: #95AFB8;
+    --groen: #5D6D51;
+    --tekst: #30382D;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 22px;
+    background-color: var(--creme);
+    color: var(--tekst);
+    font-family: 'Open Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header og navigation */
+header {
+    background-color: var(--lyseroed);
+    border-radius: 22px;
+    padding: 35px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    font-family: 'Emilys Candy', serif;
+    font-size: clamp(20px, 3vw, 44px);
+    color: var(--tekst);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #305567;
+}
+
+/* Forsiden */
+.forside {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+    gap: 40px;
+    padding: 40px 3%;
+    flex: 1;
+}
+
+h1 {
+    font-family: 'Emilys Candy', serif;
+    font-size: clamp(36px, 5.5vw, 88px);
+    font-weight: normal;
+    margin: 20px 0 40px;
+}
+
+h2 {
+    font-size: clamp(24px, 3.5vw, 54px);
+    font-weight: normal;
+}
+
+.introduktion p {
+    font-size: clamp(18px, 2.3vw, 36px);
+    line-height: 1.5;
+    max-width: 700px;
+}
+
+/* Forsidebillede */
+.forsidebillede {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 6px 6px 6px #00000040;
+}
+
+/* Knapper */
+.knap {
+    display: inline-block;
+    background-color: var(--groen);
+    color: var(--creme);
+    padding: 16px 24px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+.knap:hover {
+    background-color: #305567;
+}
+
+/* Footer */
+footer {
+    background-color: var(--blaa);
+    border-radius: 22px;
+    padding: 30px;
+    margin-top: 40px;
+    font-family: 'Emilys Candy', serif;
+}
+
+/* Mobilversion */
+@media (max-width: 768px) {
+
+    body {
+        padding: 16px;
+    }
+
+    header {
+        padding: 20px 12px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 20px;
+    }
+
+    .forside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 0;
+        gap: 16px;
+    }
+
+    .introduktion {
+        display: contents;
+    }
+
+    h1 {
+        order: 1;
+        font-size: 32px;
+        margin: 20px 0 0;
+    }
+
+    h2 {
+        order: 2;
+        font-size: 20px;
+        margin: 0;
+    }
+
+    .forsidebillede {
+        order: 3;
+    }
+
+    .introduktion p {
+        order: 4;
+        font-size: 18px;
+    }
+
+    .knap {
+        order: 5;
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+    }
+}
+/* Logo i header */
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .logo {
+        width: 56px;
+    }
+}header {
+    padding: 25px 35px;
+}
+
+/* Små hjerter mellem menupunkterne */
+@media (min-width: 769px) {
+    nav a + a::before {
+        content: "♡";
+        font-size: 20px;
+        margin-right: 35px;
+    }
+}/* Footer med illustrationer */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 22px 40px;
+}
+
+.underskrift {
+    width: 185px;
+    height: auto;
+    margin-right: auto;
+}
+
+.footer-ikoner {
+    width: 420px;
+    max-width: 40%;
+    height: auto;
+}
+
+.sociale-medier {
+    width: 165px;
+    height: auto;
+}
+
+.sociale-medier:hover {
+    opacity: 0.7;
+}
+
+/* Footer på mobil */
+@media (max-width: 768px) {
+    footer {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .underskrift {
+        order: 3;
+        width: 110px;
+        margin: 0 25%;
+    }
+
+    .footer-ikoner {
+        width: 180px;
+        max-width: 60%;
+    }
+
+    .sociale-medier {
+        width: 75px;
+    }
+}/* Footer på desktop */
+@media (min-width: 769px) {
+
+    footer {
+        display: grid;
+        grid-template-columns: 1fr auto auto 1fr;
+        align-items: center;
+        height: 110px;
+        padding: 15px 30px;
+        gap: 20px;
+        flex-shrink: 0;
+    }
+
+    .underskrift {
+        width: 150px;
+        max-height: 45px;
+        object-fit: contain;
+        margin: 0;
+    }
+
+    .footer-ikoner {
+        width: 300px;
+        max-width: 100%;
+        max-height: 75px;
+        object-fit: contain;
+    }
+
+    .sociale-medier {
+        width: 125px;
+        max-height: 75px;
+        object-fit: contain;
+    }
+
+    footer img {
+        display: block;
+    }
+
+    footer a {
+        margin: 0;
+        line-height: 0;
+    }
+}/* Kødben-menu */
+
+.mobil-header {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .desktop-menu {
+        display: none;
+    }
+
+    .mobil-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+    }
+
+    .mobil-menu summary {
+        list-style: none;
+        cursor: pointer;
+    }
+
+    .mobil-menu summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .mobil-menu summary img {
+        width: 65px;
+        height: auto;
+        display: block;
+    }
+
+    .mobil-links {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: var(--lyseroed);
+        border-radius: 15px;
+        padding: 20px;
+        width: 200px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        z-index: 100;
+    }
+
+    .mobil-menu:not([open]) .mobil-links {
+        display: none;
+    }
+
+}/* Rettelse af kødben-menu */
+
+@media (max-width: 768px) {
+
+    .mobil-menu summary {
+        position: relative;
+        z-index: 102;
+        display: block;
+        cursor: pointer;
+    }
+
+    .mobil-menu summary img {
+        pointer-events: none;
+    }
+
+    .mobil-menu:not([open]) .mobil-links {
+        display: none;
+    }
+
+}.menu-knap {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.menu-knap img {
+    width: 65px;
+    height: auto;
+    display: block;
+}
+
+.mobil-links[hidden] {
+    display: none;
+}/* Om mig-siden */
+
+.om-mig {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "bokse billede"
+        "bokse vaerktoej";
+    gap: 30px 60px;
+    padding: 40px 6%;
+    flex: 1;
+    align-content: center;
+}
+
+.om-mig-billede {
+    grid-area: billede;
+    width: 100%;
+    max-width: 460px;
+    border-radius: 12px;
+    box-shadow: 6px 6px 6px #00000040;
+    justify-self: center;
+}
+
+.om-mig-bokse {
+    grid-area: bokse;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 35px;
+}
+
+/* De tre bokse */
+
+.om-boks {
+    border-radius: 15px;
+}
+
+.om-boks summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 24px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-family: 'Emilys Candy', serif;
+    font-size: 23px;
+    color: #fff7ef;
+}
+
+.om-boks summary::-webkit-details-marker {
+    display: none;
+}
+
+.om-boks summary::after {
+    content: "+";
+}
+
+.om-boks[open] summary::after {
+    content: "-";
+}
+
+.om-boks.lilla {
+    background-color: #79657D;
+}
+
+.om-boks.blaa {
+    background-color: #4F7080;
+}
+
+.om-boks.groen {
+    background-color: #5D6D51;
+}
+
+/* Indhold i de åbne bokse */
+
+.om-indhold {
+    background-color: #E2D6D9;
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.blaa .om-indhold {
+    background-color: #95AFB8;
+}
+
+.groen .om-indhold {
+    background-color: #A7B39A;
+}
+
+.hund-illustration {
+    display: block;
+    width: 150px;
+    max-width: 50%;
+    margin-left: auto;
+}
+
+/* Tidslinje */
+
+.tidslinje {
+    list-style: none;
+    border-left: 5px solid #668B9B;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+
+.tidslinje li {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.tidslinje li::before {
+    content: "";
+    position: absolute;
+    left: -30px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: #668B9B;
+    border-radius: 50%;
+}
+
+.tidslinje p {
+    margin: 5px 0;
+}
+
+/* Værktøjskasse */
+
+.vaerktoejskasse {
+    grid-area: vaerktoej;
+    text-align: center;
+}
+
+.vaerktoejskasse h2 {
+    font-family: 'Emilys Candy', serif;
+    font-size: 28px;
+    margin: 0 0 15px;
+}
+
+.vaerktoejskasse img {
+    width: 240px;
+    max-width: 100%;
+}
+
+/* Om mig på mobil */
+
+@media (max-width: 768px) {
+
+    .om-mig {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "billede"
+            "bokse"
+            "vaerktoej";
+        padding: 25px 10px;
+        gap: 30px;
+    }
+
+    .om-mig-bokse {
+        gap: 20px;
+    }
+
+    .om-boks summary {
+        font-size: 20px;
+        padding: 18px 15px;
+    }
+
+}/* Kontaktsiden */
+
+.kontakt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    flex: 1;
+    gap: 20px;
+}
+
+.kontakt h1 {
+    font-size: clamp(36px, 6vw, 88px);
+    margin: 0 0 10px;
+}
+
+.kontakt p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.mail-knap {
+    background-color: #E2D6D9;
+    color: #30382D;
+    font-family: 'Emilys Candy', serif;
+    font-size: clamp(24px, 3vw, 40px);
+    padding: 30px 35px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.mail-knap:hover {
+    background-color: #95AFB8;
+}
+
+.kontakt h2 {
+    font-family: 'Emilys Candy', serif;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.kontakt-sociale-medier {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+}
+
+.kontakt-sociale-medier:hover {
+    opacity: 0.7;
+}
+
+/* Kontakt på mobil */
+
+@media (max-width: 768px) {
+
+    .kontakt {
+        padding: 30px 10px;
+    }
+
+    .kontakt p {
+        font-size: 17px;
+    }
+
+    .kontakt p br {
+        display: none;
+    }
+
+    .kontakt h2 {
+        font-size: 22px;
+    }
+
+    .kontakt > * {
+        order: 0;
+    }
+
+    .mail-knap {
+        padding: 20px 25px;
+    }
+
+}/* Projektoversigt */
+
+.projektoversigt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 40px 20px;
+}
+
+.projekt-menu {
+    background-color: #E2D6D9;
+    border-radius: 22px;
+    width: 100%;
+    max-width: 1000px;
+    padding: 60px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.projekt-menu a {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 430px;
+    color: #30382D;
+    text-decoration: none;
+    font-family: 'Emilys Candy', serif;
+    font-size: 30px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.projekt-menu a img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.projekt-menu a:hover {
+    background-color: #95AFB8;
+}
+
+/* Projektoversigt på mobil */
+
+@media (max-width: 768px) {
+
+    .projektoversigt {
+        padding: 25px 0;
+    }
+
+    .projekt-menu {
+        padding: 25px 15px;
+        gap: 15px;
+    }
+
+    .projekt-menu a {
+        grid-template-columns: 55px 1fr;
+        font-size: 22px;
+        gap: 15px;
+    }
+
+    .projekt-menu a img {
+        width: 50px;
+        height: 55px;
+    }
+
+}/* Fælles layout til projektsider */
+
+.projektside {
+    --projekt-farve: #E2D6D9;
+    --projekt-knap: #79657D;
+
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 0;
+    flex: 1;
+}
+
+/* Projekternes individuelle farver */
+
+.projektside.brew {
+    --projekt-farve: #E2D6D9;
+    --projekt-knap: #79657D;
+}
+
+.projektside.snudestart {
+    --projekt-farve: #A7B39A;
+    --projekt-knap: #5D6D51;
+}
+
+.projektside.spor {
+    --projekt-farve: #95AFB8;
+    --projekt-knap: #4F7080;
+}
+
+.projektside.poter {
+    --projekt-farve: #E2D6D9;
+    --projekt-knap: #79657D;
+}
+
+/* Introduktion */
+
+.projekt-intro {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    align-items: start;
+    gap: 40px;
+    padding: 20px 4%;
+}
+
+.projekt-intro h1 {
+    font-size: clamp(30px, 3vw, 48px);
+    margin: 0 0 20px;
+}
+
+.projekt-intro h3 {
+    font-size: 18px;
+    margin: 15px 0 5px;
+}
+
+.projekt-intro p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.projekt-forside {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 6px 6px 6px #00000040;
+}
+
+/* Kompetencer */
+
+.kompetencer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.kompetencer span {
+    background-color: var(--projekt-farve);
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+/* Designprocessen */
+
+.designproces {
+    background-color: var(--projekt-farve);
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.designproces h2 {
+    font-family: 'Emilys Candy', serif;
+    font-size: 32px;
+    margin: 0 0 20px;
+}
+
+.proces-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.proces-layout figure {
+    margin: 0;
+    text-align: center;
+}
+
+.proces-layout img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.proces-layout figcaption {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.proces-layout p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Det færdige resultat */
+
+.projekt-resultat {
+    padding: 15px 4%;
+}
+
+.projekt-resultat h2,
+.projekt-laering h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+.projekt-resultat p,
+.projekt-laering p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Knap til projektet */
+
+.projekt-knap {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 25px 35px;
+    background-color: var(--projekt-knap);
+    color: #FFF7EF;
+    border-radius: 22px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 22px;
+}
+
+.projekt-knap:hover {
+    background-color: #305567;
+}
+
+/* Min læring */
+
+.projekt-laering {
+    background-color: var(--projekt-farve);
+    border-radius: 20px;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+/* Ekstra projektbilleder */
+
+.projekt-galleri {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    align-items: start;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.projekt-galleri figure {
+    margin: 0;
+    text-align: center;
+}
+
+.projekt-galleri img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Projektsider på mobil */
+
+@media (max-width: 768px) {
+
+    .projektside {
+        gap: 25px;
+        padding: 20px 0;
+    }
+
+    .projekt-intro {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 20px;
+    }
+
+    .proces-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .designproces {
+        padding: 20px;
+    }
+
+    .projekt-resultat p,
+    .projekt-laering p,
+    .proces-layout p {
+        font-size: 17px;
+    }
+
+    .projekt-knap {
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    .projekt-galleri {
+        grid-template-columns: 1fr;
+    }
+
+}.logo {
+    max-height: 100px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .logo {
+        max-height: 56px;
+    }
+}/* Kontaktbillede vises kun på mobil */
+
+.kontakt-billede {
+    display: block;
+    width: 100%;
+    max-width: 425px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 6px 6px 6px #00000040;
+}
+
+@media (max-width: 768px) {
+
+    .kontakt-billede {
+        display: block;
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 6px 6px 6px #00000040;
+    }
+
+}/* Vandret billedgalleri på mobil */
+
+@media (max-width: 768px) {
+
+    .projekt-galleri {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 20px;
+        padding-bottom: 15px;
+    }
+
+    .projekt-galleri figure {
+        flex: 0 0 85%;
+        min-width: 0;
+        scroll-snap-align: start;
+    }
+
+    .projekt-galleri img {
+        width: 100%;
+        height: auto;
+    }
+
+}/* Hunden kigger over kanten af boksen */
+
+.om-indhold {
+    position: relative;
+    padding-top: 40px;
+}
+
+.hund-illustration {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    transform: translateY(-81%);
+    width: 170px;
+    max-width: 40%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Hunden på mobil */
+
+@media (max-width: 768px) {
+
+    .hund-illustration {
+        width: 130px;
+        right: 15px;
+    }
+
+}

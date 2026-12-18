@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trine Færk Marcussen | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+   <header>
+
+    <!-- Menu til computer -->
+    <nav class="desktop-menu">
+
+        <a href="index.html">
+           <img class="logo"
+     src="images/spor-ikon.png"
+     alt="Forside">
+        </a>
+
+        <a href="index.html">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Menu til mobil -->
+    <div class="mobil-header">
+
+        <a href="index.html">
+           <img class="logo"
+     src="images/spor-ikon.png"
+     alt="Forside">
+        </a>
+
+        <button class="menu-knap"
+                aria-label="Menu"
+                aria-expanded="false"
+                aria-controls="mobil-navigation"
+                onclick="skiftMenu()">
+
+            <img src="images/kodben.png" alt="">
+
+        </button>
+
+        <nav class="mobil-links"
+             id="mobil-navigation" hidden>
+
+            <a href="index.html">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-mig.html">Om mig</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </div>
+
+    <script>
+        function skiftMenu() {
+            const menu = document.getElementById("mobil-navigation");
+            const knap = document.querySelector(".menu-knap");
+
+            menu.hidden = !menu.hidden;
+            knap.setAttribute("aria-expanded", String(!menu.hidden));
+        }
+    </script>
+
+</header>
+
+    <!-- Forside -->
+ <main class="projektside spor">
+
+    <!-- Introduktion -->
+    <section class="projekt-intro">
+
+        <div class="projekt-tekst">
+
+            <h1>Spor i mørket</h1>
+
+            <div class="kompetencer">
+                <span>UI/UX</span>
+                <span>Konceptudvikling</span>
+                <span>Visuel identitet</span>
+                <span>Figma</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <h3>Om projektet</h3>
+
+            <p>Spor i mørket er et eventkoncept, der kombinerer en Halloween Walk med elementer fra et escape room. Deltagerne bevæger sig gennem en uhyggelig skov, hvor de undervejs skal løse gåder og finde ledetråde.</p>
+
+            <h3>Målgruppe</h3>
+
+            <p>Konceptet henvender sig til personer, der interesserer sig for Halloween, spænding, gåder og sociale oplevelser med venner eller familie.</p>
+
+            <h3>Min rolle</h3>
+
+            <p>Projektet var en gruppeopgave, hvor jeg blandt andet arbejdede med research, persona, user map, moodboards og UI-design. Jeg bidrog desuden til udviklingen af infobanner, FAQ og bekræftelsesoverlay.</p>
+
+        </div>
+
+        <img class="projekt-forside"
+             src="images/spor-foreside.png"
+             alt="Forsiden til Spor i mørket">
+
+    </section>
+
+    <!-- Designprocessen -->
+    <section class="designproces">
+
+        <h2>Designprocessen</h2>
+
+        <div class="proces-layout">
+
+            <figure>
+                <img src="images/spor-moodboard.png"
+                     alt="Moodboards til Spor i mørket">
+                <figcaption>Inspirations- og præsentationsmoodboard</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/spor-usermap.png"
+                     alt="User map over brugerens oplevelse">
+                <figcaption>User map</figcaption>
+            </figure>
+
+            <p>Jeg arbejdede med moodboards og visuelle virkemidler, der skulle understøtte den uhyggelige stemning. Samtidig havde jeg fokus på kontraster, typografi og visuelt hierarki, så hjemmesidens informationer var nemme at forstå.</p>
+
+        </div>
+
+    </section>
+
+    <!-- Det færdige resultat -->
+    <section class="projekt-resultat">
+
+        <h2>Det færdige resultat</h2>
+
+        <p>I gruppen udviklede vi en hjemmeside, der præsenterer eventet, giver praktiske informationer og guider brugeren gennem et bookingflow.</p>
+
+        <a class="projekt-knap"
+           href="http://spor-i-morket.trineshundekrog.dk"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Besøg vores hjemmeside →
+
+        </a>
+
+        <div class="projekt-galleri">
+
+            <figure>
+                <img src="images/spor-faq.png"
+                     alt="Praktisk information og FAQ">
+                <figcaption>Praktisk information og FAQ</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/spor-kort.png"
+                     alt="Kort over eventets rute">
+                <figcaption>Oversigt over ruten</figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+    <!-- Min læring -->
+    <section class="projekt-laering">
+
+        <h2>Min læring</h2>
+
+        <p>Gennem projektet udviklede jeg mine kompetencer inden for samarbejde, idéudvikling og fælles designprocesser. Jeg fik desuden mere erfaring med kodning og med at skabe sammenhæng mellem visuel identitet og brugeroplevelse.</p>
+
+    </section>
+
+</main>
+    <!-- Footer -->
+<footer>
+
+    <img class="underskrift"
+         src="images/underskrift.png"
+         alt="Trine Færk Marcussen">
+
+    <img class="footer-ikoner"
+         src="images/footer-ikoner.png"
+         alt="Mine kreative kompetencer">
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på sociale medier">
+
+    </a>
+
+</footer>
+
+</body>
+</html>

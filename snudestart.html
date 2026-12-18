@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trine Færk Marcussen | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+   <header>
+
+    <!-- Menu til computer -->
+    <nav class="desktop-menu">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/brew-ikon.png"
+                 alt="Forside">
+        </a>
+
+        <a href="index.html">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Menu til mobil -->
+    <div class="mobil-header">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/brew-ikon.png"
+                 alt="Forside">
+        </a>
+
+        <button class="menu-knap"
+                aria-label="Menu"
+                aria-expanded="false"
+                aria-controls="mobil-navigation"
+                onclick="skiftMenu()">
+
+            <img src="images/kodben.png" alt="">
+
+        </button>
+
+        <nav class="mobil-links"
+             id="mobil-navigation" hidden>
+
+            <a href="index.html">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-mig.html">Om mig</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </div>
+
+    <script>
+        function skiftMenu() {
+            const menu = document.getElementById("mobil-navigation");
+            const knap = document.querySelector(".menu-knap");
+
+            menu.hidden = !menu.hidden;
+            knap.setAttribute("aria-expanded", String(!menu.hidden));
+        }
+    </script>
+
+</header>
+
+    <!-- Forside -->
+   <main class="projektside snudestart">
+
+    <!-- Introduktion til projektet -->
+    <section class="projekt-intro">
+
+        <div class="projekt-tekst">
+
+            <h1>Snudestart</h1>
+
+            <div class="kompetencer">
+                <span>UI/UX</span>
+                <span>Konceptudvikling</span>
+                <span>Visuel identitet</span>
+                <span>Figma</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <h3>Om projektet</h3>
+
+            <p>Snudestart er en hjemmeside, der introducerer hundeejere til nosework. Formålet er at gøre det nemt og overskueligt at komme i gang med nosework hjemme.</p>
+
+            <h3>Målgruppe</h3>
+
+            <p>Hjemmesiden henvender sig til hundeejere, der ønsker at aktivere deres hund gennem nosework, men som har begrænset eller ingen erfaring med aktiviteten.</p>
+
+            <h3>Min rolle</h3>
+
+            <p>Projektet var en individuel opgave, hvor jeg arbejdede med konceptudvikling, målgruppe, visuel identitet, webdesign og kodning.</p>
+
+        </div>
+
+        <img class="projekt-forside"
+             src="images/snude-forside.png"
+             alt="Forsiden af Snudestart">
+
+    </section>
+
+    <!-- Designprocessen -->
+    <section class="designproces">
+
+        <h2>Designprocessen</h2>
+
+        <div class="proces-layout">
+
+            <figure>
+                <img src="images/snude-moodboard.png"
+                     alt="Moodboard med inspiration til Snudestart">
+                <figcaption>Moodboard</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/snude-styletile.png"
+                     alt="Snudestarts farver og visuelle identitet">
+                <figcaption>Style tile</figcaption>
+            </figure>
+
+            <p>Jeg udviklede et moodboard og en style tile som grundlag for hjemmesidens visuelle udtryk. Jeg havde fokus på at skabe en overskuelig og imødekommende hjemmeside med tydelig navigation og vejledning til begyndere.</p>
+
+        </div>
+
+    </section>
+
+    <!-- Det færdige resultat -->
+    <section class="projekt-resultat">
+
+        <h2>Det færdige resultat</h2>
+
+        <p>Jeg designede hjemmesiden i Figma til både desktop og mobil og omsatte efterfølgende designet til en hjemmeside ved hjælp af HTML og CSS.</p>
+
+        <a class="projekt-knap"
+           href="http://snudestart.trineshundekrog.dk"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Besøg min hjemmeside →
+
+        </a>
+
+    </section>
+
+    <!-- Min læring -->
+    <section class="projekt-laering">
+
+        <h2>Min læring</h2>
+
+        <p>Gennem projektet fik jeg erfaring med at omsætte et visuelt design til en fungerende hjemmeside. Jeg udviklede mine kompetencer inden for HTML, CSS, responsivt design og publicering af hjemmesider.</p>
+
+    </section>
+
+</main>
+    <!-- Footer -->
+<footer>
+
+    <img class="underskrift"
+         src="images/underskrift.png"
+         alt="Trine Færk Marcussen">
+
+    <img class="footer-ikoner"
+         src="images/footer-ikoner.png"
+         alt="Mine kreative kompetencer">
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på sociale medier">
+
+    </a>
+
+</footer>
+
+</body>
+</html>

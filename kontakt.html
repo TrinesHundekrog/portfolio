@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trine Færk Marcussen | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+  <header>
+
+    <!-- Menu til computer -->
+    <nav class="desktop-menu">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/logo.png"
+                 alt="Forside">
+        </a>
+
+        <a href="index.html">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Menu til mobil -->
+    <div class="mobil-header">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/logo.png"
+                 alt="Forside">
+        </a>
+
+        <button class="menu-knap"
+                aria-label="Menu"
+                aria-expanded="false"
+                aria-controls="mobil-navigation"
+                onclick="skiftMenu()">
+
+            <img src="images/kodben.png" alt="">
+
+        </button>
+
+        <nav class="mobil-links"
+             id="mobil-navigation" hidden>
+
+            <a href="index.html">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-mig.html">Om mig</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </div>
+
+    <script>
+        function skiftMenu() {
+            const menu = document.getElementById("mobil-navigation");
+            const knap = document.querySelector(".menu-knap");
+
+            menu.hidden = !menu.hidden;
+            knap.setAttribute("aria-expanded", String(!menu.hidden));
+        }
+    </script>
+
+</header>
+
+
+    <!-- Forside -->
+  <main class="kontakt">
+    <img class="kontakt-billede"
+     src="images/kontakt-billede.png"
+     alt="Trine på gåtur med Molly og Zitta">
+
+    <h1>Lad os skabe noget sammen</h1>
+
+    <p>
+        Har du spørgsmål til mine projekter,<br>
+        eller kunne du se mig som en del af din virksomhed?<br>
+        Så er du meget velkommen til at kontakte mig.
+    </p>
+
+    <a class="mail-knap"
+       href="mailto:trineshundekrog@gmail.com">
+        Send mig en mail
+    </a>
+
+    <h2>Find mig også på de sociale medier</h2>
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="kontakt-sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på Facebook, TikTok og Instagram">
+
+    </a>
+
+</main>
+
+    <!-- Footer -->
+<footer>
+
+    <img class="underskrift"
+         src="images/underskrift.png"
+         alt="Trine Færk Marcussen">
+
+    <img class="footer-ikoner"
+         src="images/footer-ikoner.png"
+         alt="Mine kreative kompetencer">
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på sociale medier">
+
+    </a>
+
+</footer>
+
+</body>
+</html>

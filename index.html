@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trine Færk Marcussen | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+   <header>
+
+    <!-- Menu til computer -->
+    <nav class="desktop-menu">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/logo.png"
+                 alt="Forside">
+        </a>
+
+        <a href="index.html">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Menu til mobil -->
+    <div class="mobil-header">
+
+        <a href="index.html">
+            <img class="logo"
+                 src="images/logo.png"
+                 alt="Forside">
+        </a>
+
+        <button class="menu-knap"
+                aria-label="Menu"
+                aria-expanded="false"
+                aria-controls="mobil-navigation"
+                onclick="skiftMenu()">
+
+            <img src="images/kodben.png" alt="">
+
+        </button>
+
+        <nav class="mobil-links"
+             id="mobil-navigation" hidden>
+
+            <a href="index.html">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-mig.html">Om mig</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </div>
+
+    <script>
+        function skiftMenu() {
+            const menu = document.getElementById("mobil-navigation");
+            const knap = document.querySelector(".menu-knap");
+
+            menu.hidden = !menu.hidden;
+            knap.setAttribute("aria-expanded", String(!menu.hidden));
+        }
+    </script>
+
+</header>
+
+    <!-- Forside -->
+    <main class="forside">
+
+        <div class="introduktion">
+            <h1>Trine Færk Marcussen</h1>
+            <h2>Multimediedesignstuderende</h2>
+
+            <p>Kreativitet og visuel kommunikation
+            med passion for hunde, dyr og natur.</p>
+
+            <a class="knap" href="projekter.html">
+                Se mine projekter →
+            </a>
+        </div>
+
+        <img class="forsidebillede"
+             src="images/forside.jpg"
+             alt="Trine med sine hunde Molly og Zitta">
+
+    </main>
+
+    <!-- Footer -->
+<footer>
+
+    <img class="underskrift"
+         src="images/underskrift.png"
+         alt="Trine Færk Marcussen">
+
+    <img class="footer-ikoner"
+         src="images/footer-ikoner.png"
+         alt="Mine kreative kompetencer">
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på sociale medier">
+
+    </a>
+
+</footer>
+
+</body>
+</html>

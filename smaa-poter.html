@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trine Færk Marcussen | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+   <header>
+
+    <!-- Menu til computer -->
+    <nav class="desktop-menu">
+
+        <a href="index.html">
+          <img class="logo"
+     src="images/poter-ikon.png"
+     alt="Forside">
+        </a>
+
+        <a href="index.html">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Menu til mobil -->
+    <div class="mobil-header">
+
+        <a href="index.html">
+          <img class="logo"
+     src="images/poter-ikon.png"
+     alt="Forside">
+        </a>
+
+        <button class="menu-knap"
+                aria-label="Menu"
+                aria-expanded="false"
+                aria-controls="mobil-navigation"
+                onclick="skiftMenu()">
+
+            <img src="images/kodben.png" alt="">
+
+        </button>
+
+        <nav class="mobil-links"
+             id="mobil-navigation" hidden>
+
+            <a href="index.html">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-mig.html">Om mig</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </div>
+
+    <script>
+        function skiftMenu() {
+            const menu = document.getElementById("mobil-navigation");
+            const knap = document.querySelector(".menu-knap");
+
+            menu.hidden = !menu.hidden;
+            knap.setAttribute("aria-expanded", String(!menu.hidden));
+        }
+    </script>
+
+</header>
+
+    <!-- Forside -->
+ <main class="projektside poter">
+
+    <!-- Introduktion -->
+    <section class="projekt-intro">
+
+        <div class="projekt-tekst">
+
+            <h1>Små poter, store oplevelser</h1>
+
+            <div class="kompetencer">
+                <span>Videoproduktion</span>
+                <span>Storytelling</span>
+                <span>SoMe</span>
+                <span>Storyboard</span>
+                <span>Research</span>
+                <span>VN</span>
+            </div>
+
+            <h3>Om projektet</h3>
+
+            <p>Små poter, store oplevelser er en shortform-video udviklet til Øreholmgaard Hundecenter. Videoen følger border collie-hvalpen Oda på opdagelse i hundecentrets faciliteter med fokus på nysgerrighed, tryghed og positive oplevelser.</p>
+
+            <h3>Målgruppe</h3>
+
+            <p>Videoen henvender sig til nuværende og kommende hundeejere, der ønsker inspiration til miljøtræning og aktivering af deres hund.</p>
+
+            <h3>Min rolle</h3>
+
+            <p>Projektet var en individuel opgave, hvor jeg arbejdede med research, virksomhedsinterview, konceptudvikling, storyboard, videooptagelse og redigering.</p>
+
+        </div>
+
+        <img class="projekt-forside"
+             src="images/oda-forside.png"
+             alt="Border collie-hvalpen Oda">
+
+    </section>
+
+    <!-- Designprocessen -->
+    <section class="designproces">
+
+        <h2>Designprocessen</h2>
+
+        <div class="proces-layout">
+
+            <figure>
+                <img src="images/oda-mindmap.png"
+                     alt="Mindmap til udvikling af videoidéen">
+                <figcaption>Mindmap</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/oda-storyboard.png"
+                     alt="Storyboard over Odas første besøg">
+                <figcaption>Storyboard</figcaption>
+            </figure>
+
+            <p>Med udgangspunkt i virksomhedens ønsker og målgruppe udviklede jeg et koncept, mindmap, storyboard og en skudliste. Jeg havde fokus på at formidle en autentisk og positiv oplevelse gennem visuel storytelling.</p>
+
+        </div>
+
+    </section>
+
+    <!-- Det færdige resultat -->
+    <section class="projekt-resultat">
+
+        <h2>Det færdige resultat</h2>
+
+        <p>Jeg producerede en shortform-video med en varighed på cirka 1 minut og 25 sekunder. Videoen blev optaget med min iPhone 15 og redigeret i VN med fokus på formidling til sociale medier.</p>
+
+        <a class="projekt-knap"
+           href="https://drive.google.com/file/d/1vRaczm5ngOVCP3X_0slIZk9PHTj7cCsU/view?pli=1"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Se min video →
+
+        </a>
+
+        <div class="projekt-galleri">
+
+            <figure>
+                <img src="images/oda-friloeb.png"
+                     alt="Oda undersøger fritløbsområdet">
+                <figcaption>Oda i fritløbsområdet</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/oda-miljoehal.png"
+                     alt="Oda træner i miljøhallen">
+                <figcaption>Oda i miljøhallen</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/oda-redigering.png"
+                     alt="Redigeringsprocessen i VN">
+                <figcaption>Redigering af videoen</figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+    <!-- Min læring -->
+    <section class="projekt-laering">
+
+        <h2>Min læring</h2>
+
+        <p>Gennem projektet udviklede jeg mine kompetencer inden for videoproduktion, storytelling og målrettet kommunikation. Jeg fik erfaring med at samarbejde med en virksomhed og omsætte dens ønsker til et visuelt produkt.</p>
+
+    </section>
+
+</main>
+    <!-- Footer -->
+<footer>
+
+    <img class="underskrift"
+         src="images/underskrift.png"
+         alt="Trine Færk Marcussen">
+
+    <img class="footer-ikoner"
+         src="images/footer-ikoner.png"
+         alt="Mine kreative kompetencer">
+
+    <a href="https://linktr.ee/trineshundekrog"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <img class="sociale-medier"
+             src="images/sociale-medier.png"
+             alt="Find mig på sociale medier">
+
+    </a>
+
+</footer>
+
+</body>
+</html>
